@@ -8,7 +8,7 @@ Prepared before the code. v1 boxes are checked only after the tests pass.
 - [x] `python -m unittest test_gramschmidt.py` passes
 
 ## Later
-- [ ] Modified Gram-Schmidt for better rounding
+- [x] Modified Gram-Schmidt for better rounding
 - [ ] QR factorization
 
 ## Not in this repository

@@ -31,3 +31,21 @@ The first test checks that the two output vectors are unit length and that their
 Classical Gram-Schmidt, not the modified version, so rounding error grows with the number of vectors. No QR factorization. Both are unchecked in `ROADMAP.md`. Standard library only (`math.sqrt`).
 
 MIT.
+## Arguments
+
+```
+python gramschmidt.py 1,1 1,0
+```
+
+```
+[0.7071067811865475, 0.7071067811865475]
+[0.7071067811865477, -0.7071067811865474]
+```
+
+Each argument is one vector, comma-separated. No arguments still prints the example above.
+
+`modified_gram_schmidt` subtracts the new basis vector from the vectors still waiting, which rounds better than the classical pass on longer lists. On this pair the second vector is:
+
+```
+[0.7071067811865477, -0.7071067811865474]
+```
